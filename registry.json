@@ -1,0 +1,2815 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "game": "Buildshaft",
+    "atlas_grid": 16,
+    "tick_rate": 20
+  },
+  "blocks": [
+    {
+      "id": 0,
+      "key": "air",
+      "name": "Воздух",
+      "hardness": 0,
+      "tool": "none",
+      "min_tier": 0,
+      "layer": "none",
+      "solid": false,
+      "opacity": 0,
+      "light": 0,
+      "biome_tint": false,
+      "textures": {},
+      "drops": []
+    },
+    {
+      "id": 1,
+      "key": "stone",
+      "name": "Камень",
+      "hardness": 1.5,
+      "tool": "pickaxe",
+      "min_tier": 1,
+      "layer": "opaque",
+      "solid": true,
+      "opacity": 15,
+      "light": 0,
+      "biome_tint": false,
+      "textures": {
+        "all": [
+          1,
+          0
+        ]
+      },
+      "drops": [
+        {
+          "item": "cobblestone",
+          "count": [
+            1,
+            1
+          ],
+          "chance": 1
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "key": "grass_block",
+      "name": "Дерн",
+      "hardness": 0.6,
+      "tool": "shovel",
+      "min_tier": 0,
+      "layer": "opaque",
+      "solid": true,
+      "opacity": 15,
+      "light": 0,
+      "biome_tint": true,
+      "textures": {
+        "top": [
+          0,
+          0
+        ],
+        "bottom": [
+          2,
+          0
+        ],
+        "side": [
+          3,
+          0
+        ]
+      },
+      "drops": [
+        {
+          "item": "dirt",
+          "count": [
+            1,
+            1
+          ],
+          "chance": 1
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "key": "dirt",
+      "name": "Земля",
+      "hardness": 0.5,
+      "tool": "shovel",
+      "min_tier": 0,
+      "layer": "opaque",
+      "solid": true,
+      "opacity": 15,
+      "light": 0,
+      "biome_tint": false,
+      "textures": {
+        "all": [
+          2,
+          0
+        ]
+      },
+      "drops": [
+        {
+          "item": "dirt",
+          "count": [
+            1,
+            1
+          ],
+          "chance": 1
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "key": "cobblestone",
+      "name": "Булыжник",
+      "hardness": 2,
+      "tool": "pickaxe",
+      "min_tier": 1,
+      "layer": "opaque",
+      "solid": true,
+      "opacity": 15,
+      "light": 0,
+      "biome_tint": false,
+      "textures": {
+        "all": [
+          4,
+          0
+        ]
+      },
+      "drops": [
+        {
+          "item": "cobblestone",
+          "count": [
+            1,
+            1
+          ],
+          "chance": 1
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "key": "oak_planks",
+      "name": "Дубовые доски",
+      "hardness": 2,
+      "tool": "axe",
+      "min_tier": 0,
+      "layer": "opaque",
+      "solid": true,
+      "opacity": 15,
+      "light": 0,
+      "biome_tint": false,
+      "textures": {
+        "all": [
+          5,
+          0
+        ]
+      },
+      "drops": [
+        {
+          "item": "oak_planks",
+          "count": [
+            1,
+            1
+          ],
+          "chance": 1
+        }
+      ],
+      "fuel_ticks": 300
+    },
+    {
+      "id": 6,
+      "key": "bedrock",
+      "name": "Бедрок",
+      "hardness": -1,
+      "tool": "none",
+      "min_tier": 99,
+      "layer": "opaque",
+      "solid": true,
+      "opacity": 15,
+      "light": 0,
+      "biome_tint": false,
+      "textures": {
+        "all": [
+          6,
+          0
+        ]
+      },
+      "drops": []
+    },
+    {
+      "id": 7,
+      "key": "sand",
+      "name": "Песок",
+      "hardness": 0.5,
+      "tool": "shovel",
+      "min_tier": 0,
+      "layer": "opaque",
+      "solid": true,
+      "opacity": 15,
+      "light": 0,
+      "biome_tint": false,
+      "gravity": true,
+      "textures": {
+        "all": [
+          7,
+          0
+        ]
+      },
+      "drops": [
+        {
+          "item": "sand",
+          "count": [
+            1,
+            1
+          ],
+          "chance": 1
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "key": "gravel",
+      "name": "Гравий",
+      "hardness": 0.6,
+      "tool": "shovel",
+      "min_tier": 0,
+      "layer": "opaque",
+      "solid": true,
+      "opacity": 15,
+      "light": 0,
+      "biome_tint": false,
+      "gravity": true,
+      "textures": {
+        "all": [
+          8,
+          0
+        ]
+      },
+      "drops": [
+        {
+          "item": "flint",
+          "count": [
+            1,
+            1
+          ],
+          "chance": 0.1
+        },
+        {
+          "item": "gravel",
+          "count": [
+            1,
+            1
+          ],
+          "chance": 0.9
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "key": "oak_log",
+      "name": "Дубовое бревно",
+      "hardness": 2,
+      "tool": "axe",
+      "min_tier": 0,
+      "layer": "opaque",
+      "solid": true,
+      "opacity": 15,
+      "light": 0,
+      "biome_tint": false,
+      "textures": {
+        "top": [
+          9,
+          0
+        ],
+        "bottom": [
+          9,
+          0
+        ],
+        "side": [
+          10,
+          0
+        ]
+      },
+      "drops": [
+        {
+          "item": "oak_log",
+          "count": [
+            1,
+            1
+          ],
+          "chance": 1
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "key": "oak_leaves",
+      "name": "Листва дуба",
+      "hardness": 0.2,
+      "tool": "shears",
+      "min_tier": 0,
+      "layer": "cutout",
+      "solid": true,
+      "opacity": 1,
+      "light": 0,
+      "biome_tint": true,
+      "textures": {
+        "all": [
+          11,
+          0
+        ]
+      },
+      "drops": [
+        {
+          "item": "oak_sapling",
+          "count": [
+            1,
+            1
+          ],
+          "chance": 0.05
+        },
+        {
+          "item": "apple",
+          "count": [
+            1,
+            1
+          ],
+          "chance": 0.01
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "key": "glass",
+      "name": "Стекло",
+      "hardness": 0.3,
+      "tool": "any",
+      "min_tier": 0,
+      "layer": "cutout",
+      "solid": true,
+      "opacity": 0,
+      "light": 0,
+      "biome_tint": false,
+      "textures": {
+        "all": [
+          12,
+          0
+        ]
+      },
+      "drops": []
+    },
+    {
+      "id": 12,
+      "key": "coal_ore",
+      "name": "Угольная руда",
+      "hardness": 3,
+      "tool": "pickaxe",
+      "min_tier": 1,
+      "layer": "opaque",
+      "solid": true,
+      "opacity": 15,
+      "light": 0,
+      "biome_tint": false,
+      "textures": {
+        "all": [
+          13,
+          0
+        ]
+      },
+      "drops": [
+        {
+          "item": "coal",
+          "count": [
+            1,
+            1
+          ],
+          "chance": 1
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "key": "iron_ore",
+      "name": "Железная руда",
+      "hardness": 3,
+      "tool": "pickaxe",
+      "min_tier": 2,
+      "layer": "opaque",
+      "solid": true,
+      "opacity": 15,
+      "light": 0,
+      "biome_tint": false,
+      "textures": {
+        "all": [
+          14,
+          0
+        ]
+      },
+      "drops": [
+        {
+          "item": "raw_iron",
+          "count": [
+            1,
+            1
+          ],
+          "chance": 1
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "key": "gold_ore",
+      "name": "Золотая руда",
+      "hardness": 3,
+      "tool": "pickaxe",
+      "min_tier": 3,
+      "layer": "opaque",
+      "solid": true,
+      "opacity": 15,
+      "light": 0,
+      "biome_tint": false,
+      "textures": {
+        "all": [
+          15,
+          0
+        ]
+      },
+      "drops": [
+        {
+          "item": "raw_gold",
+          "count": [
+            1,
+            1
+          ],
+          "chance": 1
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "key": "diamond_ore",
+      "name": "Алмазная руда",
+      "hardness": 3,
+      "tool": "pickaxe",
+      "min_tier": 3,
+      "layer": "opaque",
+      "solid": true,
+      "opacity": 15,
+      "light": 0,
+      "biome_tint": false,
+      "textures": {
+        "all": [
+          0,
+          1
+        ]
+      },
+      "drops": [
+        {
+          "item": "diamond",
+          "count": [
+            1,
+            1
+          ],
+          "chance": 1
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "key": "redstone_ore",
+      "name": "Редстоун-руда",
+      "hardness": 3,
+      "tool": "pickaxe",
+      "min_tier": 3,
+      "layer": "opaque",
+      "solid": true,
+      "opacity": 15,
+      "light": 0,
+      "biome_tint": false,
+      "textures": {
+        "all": [
+          1,
+          1
+        ]
+      },
+      "drops": [
+        {
+          "item": "redstone_dust",
+          "count": [
+            4,
+            5
+          ],
+          "chance": 1
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "key": "crafting_table",
+      "name": "Верстак",
+      "hardness": 2.5,
+      "tool": "axe",
+      "min_tier": 0,
+      "layer": "opaque",
+      "solid": true,
+      "opacity": 15,
+      "light": 0,
+      "biome_tint": false,
+      "interactable": "crafting_3x3",
+      "textures": {
+        "top": [
+          2,
+          1
+        ],
+        "bottom": [
+          5,
+          0
+        ],
+        "side": [
+          3,
+          1
+        ]
+      },
+      "drops": [
+        {
+          "item": "crafting_table",
+          "count": [
+            1,
+            1
+          ],
+          "chance": 1
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "key": "furnace",
+      "name": "Печь",
+      "hardness": 3.5,
+      "tool": "pickaxe",
+      "min_tier": 1,
+      "layer": "opaque",
+      "solid": true,
+      "opacity": 15,
+      "light": 0,
+      "biome_tint": false,
+      "interactable": "furnace",
+      "textures": {
+        "top": [
+          4,
+          1
+        ],
+        "bottom": [
+          4,
+          1
+        ],
+        "front": [
+          5,
+          1
+        ],
+        "side": [
+          6,
+          1
+        ]
+      },
+      "drops": [
+        {
+          "item": "furnace",
+          "count": [
+            1,
+            1
+          ],
+          "chance": 1
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "key": "chest",
+      "name": "Сундук",
+      "hardness": 2.5,
+      "tool": "axe",
+      "min_tier": 0,
+      "layer": "opaque",
+      "solid": true,
+      "opacity": 15,
+      "light": 0,
+      "biome_tint": false,
+      "interactable": "chest",
+      "textures": {
+        "top": [
+          7,
+          1
+        ],
+        "bottom": [
+          7,
+          1
+        ],
+        "front": [
+          8,
+          1
+        ],
+        "side": [
+          9,
+          1
+        ]
+      },
+      "drops": [
+        {
+          "item": "chest",
+          "count": [
+            1,
+            1
+          ],
+          "chance": 1
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "key": "water",
+      "name": "Вода",
+      "hardness": -1,
+      "tool": "none",
+      "min_tier": 99,
+      "layer": "translucent",
+      "solid": false,
+      "opacity": 2,
+      "light": 0,
+      "biome_tint": true,
+      "liquid": {
+        "spread": 7,
+        "tick_delay": 5
+      },
+      "textures": {
+        "all": [
+          10,
+          1
+        ]
+      },
+      "drops": []
+    },
+    {
+      "id": 21,
+      "key": "lava",
+      "name": "Лава",
+      "hardness": -1,
+      "tool": "none",
+      "min_tier": 99,
+      "layer": "opaque",
+      "solid": false,
+      "opacity": 15,
+      "light": 15,
+      "biome_tint": false,
+      "liquid": {
+        "spread": 3,
+        "tick_delay": 30
+      },
+      "textures": {
+        "all": [
+          11,
+          1
+        ]
+      },
+      "drops": []
+    },
+    {
+      "id": 22,
+      "key": "torch",
+      "name": "Факел",
+      "hardness": 0.05,
+      "tool": "any",
+      "min_tier": 0,
+      "layer": "cutout",
+      "solid": false,
+      "opacity": 0,
+      "light": 14,
+      "biome_tint": false,
+      "textures": {
+        "all": [
+          12,
+          1
+        ]
+      },
+      "drops": [
+        {
+          "item": "torch",
+          "count": [
+            1,
+            1
+          ],
+          "chance": 1
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "key": "sandstone",
+      "name": "Песчаник",
+      "hardness": 0.8,
+      "tool": "pickaxe",
+      "min_tier": 1,
+      "layer": "opaque",
+      "solid": true,
+      "opacity": 15,
+      "light": 0,
+      "biome_tint": false,
+      "textures": {
+        "top": [
+          13,
+          1
+        ],
+        "bottom": [
+          14,
+          1
+        ],
+        "side": [
+          15,
+          1
+        ]
+      },
+      "drops": [
+        {
+          "item": "sandstone",
+          "count": [
+            1,
+            1
+          ],
+          "chance": 1
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "key": "snow_block",
+      "name": "Блок снега",
+      "hardness": 0.2,
+      "tool": "shovel",
+      "min_tier": 1,
+      "layer": "opaque",
+      "solid": true,
+      "opacity": 15,
+      "light": 0,
+      "biome_tint": false,
+      "textures": {
+        "all": [
+          0,
+          2
+        ]
+      },
+      "drops": [
+        {
+          "item": "snowball",
+          "count": [
+            4,
+            4
+          ],
+          "chance": 1
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "key": "ice",
+      "name": "Лед",
+      "hardness": 0.5,
+      "tool": "pickaxe",
+      "min_tier": 0,
+      "layer": "translucent",
+      "solid": true,
+      "opacity": 2,
+      "light": 0,
+      "biome_tint": false,
+      "slippery": 0.98,
+      "textures": {
+        "all": [
+          1,
+          2
+        ]
+      },
+      "drops": []
+    },
+    {
+      "id": 26,
+      "key": "clay",
+      "name": "Глина",
+      "hardness": 0.6,
+      "tool": "shovel",
+      "min_tier": 0,
+      "layer": "opaque",
+      "solid": true,
+      "opacity": 15,
+      "light": 0,
+      "biome_tint": false,
+      "textures": {
+        "all": [
+          2,
+          2
+        ]
+      },
+      "drops": [
+        {
+          "item": "clay_ball",
+          "count": [
+            4,
+            4
+          ],
+          "chance": 1
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "key": "brick_block",
+      "name": "Кирпичи",
+      "hardness": 2,
+      "tool": "pickaxe",
+      "min_tier": 1,
+      "layer": "opaque",
+      "solid": true,
+      "opacity": 15,
+      "light": 0,
+      "biome_tint": false,
+      "textures": {
+        "all": [
+          3,
+          2
+        ]
+      },
+      "drops": [
+        {
+          "item": "brick_block",
+          "count": [
+            1,
+            1
+          ],
+          "chance": 1
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "key": "tnt",
+      "name": "Динамит",
+      "hardness": 0.05,
+      "tool": "any",
+      "min_tier": 0,
+      "layer": "opaque",
+      "solid": true,
+      "opacity": 15,
+      "light": 0,
+      "biome_tint": false,
+      "explosive": {
+        "radius": 4,
+        "fuse_ticks": 80
+      },
+      "textures": {
+        "top": [
+          4,
+          2
+        ],
+        "bottom": [
+          5,
+          2
+        ],
+        "side": [
+          6,
+          2
+        ]
+      },
+      "drops": [
+        {
+          "item": "tnt",
+          "count": [
+            1,
+            1
+          ],
+          "chance": 1
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "key": "obsidian",
+      "name": "Обсидиан",
+      "hardness": 15,
+      "tool": "pickaxe",
+      "min_tier": 4,
+      "layer": "opaque",
+      "solid": true,
+      "opacity": 15,
+      "light": 0,
+      "biome_tint": false,
+      "textures": {
+        "all": [
+          7,
+          2
+        ]
+      },
+      "drops": [
+        {
+          "item": "obsidian",
+          "count": [
+            1,
+            1
+          ],
+          "chance": 1
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "key": "glowstone",
+      "name": "Светящийся камень",
+      "hardness": 0.3,
+      "tool": "any",
+      "min_tier": 0,
+      "layer": "opaque",
+      "solid": true,
+      "opacity": 15,
+      "light": 15,
+      "biome_tint": false,
+      "textures": {
+        "all": [
+          8,
+          2
+        ]
+      },
+      "drops": [
+        {
+          "item": "glowstone_dust",
+          "count": [
+            2,
+            4
+          ],
+          "chance": 1
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "key": "birch_log",
+      "name": "Березовое бревно",
+      "hardness": 2,
+      "tool": "axe",
+      "min_tier": 0,
+      "layer": "opaque",
+      "solid": true,
+      "opacity": 15,
+      "light": 0,
+      "biome_tint": false,
+      "textures": {
+        "top": [
+          9,
+          2
+        ],
+        "bottom": [
+          9,
+          2
+        ],
+        "side": [
+          10,
+          2
+        ]
+      },
+      "drops": [
+        {
+          "item": "birch_log",
+          "count": [
+            1,
+            1
+          ],
+          "chance": 1
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "key": "birch_planks",
+      "name": "Березовые доски",
+      "hardness": 2,
+      "tool": "axe",
+      "min_tier": 0,
+      "layer": "opaque",
+      "solid": true,
+      "opacity": 15,
+      "light": 0,
+      "biome_tint": false,
+      "textures": {
+        "all": [
+          11,
+          2
+        ]
+      },
+      "drops": [
+        {
+          "item": "birch_planks",
+          "count": [
+            1,
+            1
+          ],
+          "chance": 1
+        }
+      ],
+      "fuel_ticks": 300
+    },
+    {
+      "id": 33,
+      "key": "spruce_log",
+      "name": "Еловое бревно",
+      "hardness": 2,
+      "tool": "axe",
+      "min_tier": 0,
+      "layer": "opaque",
+      "solid": true,
+      "opacity": 15,
+      "light": 0,
+      "biome_tint": false,
+      "textures": {
+        "top": [
+          12,
+          2
+        ],
+        "bottom": [
+          12,
+          2
+        ],
+        "side": [
+          13,
+          2
+        ]
+      },
+      "drops": [
+        {
+          "item": "spruce_log",
+          "count": [
+            1,
+            1
+          ],
+          "chance": 1
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "key": "spruce_planks",
+      "name": "Еловые доски",
+      "hardness": 2,
+      "tool": "axe",
+      "min_tier": 0,
+      "layer": "opaque",
+      "solid": true,
+      "opacity": 15,
+      "light": 0,
+      "biome_tint": false,
+      "textures": {
+        "all": [
+          14,
+          2
+        ]
+      },
+      "drops": [
+        {
+          "item": "spruce_planks",
+          "count": [
+            1,
+            1
+          ],
+          "chance": 1
+        }
+      ],
+      "fuel_ticks": 300
+    },
+    {
+      "id": 35,
+      "key": "cactus",
+      "name": "Кактус",
+      "hardness": 0.4,
+      "tool": "any",
+      "min_tier": 0,
+      "layer": "cutout",
+      "solid": true,
+      "opacity": 0,
+      "light": 0,
+      "biome_tint": false,
+      "contact_damage": 1,
+      "textures": {
+        "top": [
+          15,
+          2
+        ],
+        "bottom": [
+          0,
+          3
+        ],
+        "side": [
+          1,
+          3
+        ]
+      },
+      "drops": [
+        {
+          "item": "cactus",
+          "count": [
+            1,
+            1
+          ],
+          "chance": 1
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "key": "tall_grass",
+      "name": "Трава",
+      "hardness": 0,
+      "tool": "any",
+      "min_tier": 0,
+      "layer": "cutout",
+      "solid": false,
+      "opacity": 0,
+      "light": 0,
+      "biome_tint": true,
+      "textures": {
+        "all": [
+          2,
+          3
+        ]
+      },
+      "drops": [
+        {
+          "item": "wheat_seeds",
+          "count": [
+            1,
+            1
+          ],
+          "chance": 0.12
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "key": "redstone_wire",
+      "name": "Редстоун-провод",
+      "hardness": 0,
+      "tool": "any",
+      "min_tier": 0,
+      "layer": "cutout",
+      "solid": false,
+      "opacity": 0,
+      "light": 0,
+      "biome_tint": false,
+      "redstone": "wire",
+      "textures": {
+        "all": [
+          3,
+          3
+        ],
+        "active": [
+          14,
+          3
+        ]
+      },
+      "drops": [
+        {
+          "item": "redstone_dust",
+          "count": [
+            1,
+            1
+          ],
+          "chance": 1
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "key": "lever",
+      "name": "Рычаг",
+      "hardness": 0.5,
+      "tool": "any",
+      "min_tier": 0,
+      "layer": "cutout",
+      "solid": false,
+      "opacity": 0,
+      "light": 0,
+      "biome_tint": false,
+      "redstone": "source",
+      "textures": {
+        "all": [
+          4,
+          3
+        ]
+      },
+      "drops": [
+        {
+          "item": "lever",
+          "count": [
+            1,
+            1
+          ],
+          "chance": 1
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "key": "redstone_lamp",
+      "name": "Редстоун-лампа",
+      "hardness": 0.3,
+      "tool": "any",
+      "min_tier": 0,
+      "layer": "opaque",
+      "solid": true,
+      "opacity": 15,
+      "light": 0,
+      "biome_tint": false,
+      "redstone": "consumer",
+      "textures": {
+        "all": [
+          5,
+          3
+        ],
+        "active": [
+          6,
+          3
+        ]
+      },
+      "drops": [
+        {
+          "item": "redstone_lamp",
+          "count": [
+            1,
+            1
+          ],
+          "chance": 1
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "key": "oak_slab",
+      "name": "Дубовая плита",
+      "hardness": 2,
+      "tool": "axe",
+      "min_tier": 0,
+      "layer": "opaque",
+      "solid": true,
+      "opacity": 0,
+      "light": 0,
+      "biome_tint": false,
+      "height": 0.5,
+      "textures": {
+        "all": [
+          5,
+          0
+        ]
+      },
+      "drops": [
+        {
+          "item": "oak_slab",
+          "count": [
+            1,
+            1
+          ],
+          "chance": 1
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "key": "button",
+      "name": "Кнопка",
+      "hardness": 0.5,
+      "tool": "any",
+      "min_tier": 0,
+      "layer": "cutout",
+      "solid": false,
+      "opacity": 0,
+      "light": 0,
+      "biome_tint": false,
+      "redstone": "source",
+      "textures": {
+        "all": [
+          7,
+          3
+        ]
+      },
+      "drops": [
+        {
+          "item": "button",
+          "count": [
+            1,
+            1
+          ],
+          "chance": 1
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "key": "pressure_plate",
+      "name": "Нажимная плита",
+      "hardness": 0.5,
+      "tool": "any",
+      "min_tier": 0,
+      "layer": "cutout",
+      "solid": false,
+      "opacity": 0,
+      "light": 0,
+      "biome_tint": false,
+      "redstone": "source",
+      "textures": {
+        "all": [
+          8,
+          3
+        ]
+      },
+      "drops": [
+        {
+          "item": "pressure_plate",
+          "count": [
+            1,
+            1
+          ],
+          "chance": 1
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "key": "sunbell",
+      "name": "Златоцвет",
+      "hardness": 0,
+      "tool": "any",
+      "min_tier": 0,
+      "layer": "cutout",
+      "solid": false,
+      "opacity": 0,
+      "light": 0,
+      "biome_tint": true,
+      "textures": {
+        "all": [
+          9,
+          3
+        ]
+      },
+      "drops": [
+        {
+          "item": "sunbell",
+          "count": [
+            1,
+            1
+          ],
+          "chance": 1
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "key": "fern",
+      "name": "Папоротник",
+      "hardness": 0,
+      "tool": "any",
+      "min_tier": 0,
+      "layer": "cutout",
+      "solid": false,
+      "opacity": 0,
+      "light": 0,
+      "biome_tint": true,
+      "textures": {
+        "all": [
+          10,
+          3
+        ]
+      },
+      "drops": [
+        {
+          "item": "fern",
+          "count": [
+            1,
+            1
+          ],
+          "chance": 1
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "key": "dry_bush",
+      "name": "Сухой куст",
+      "hardness": 0,
+      "tool": "any",
+      "min_tier": 0,
+      "layer": "cutout",
+      "solid": false,
+      "opacity": 0,
+      "light": 0,
+      "biome_tint": true,
+      "textures": {
+        "all": [
+          11,
+          3
+        ]
+      },
+      "drops": [
+        {
+          "item": "dry_bush",
+          "count": [
+            1,
+            1
+          ],
+          "chance": 1
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "key": "vine",
+      "name": "Лиана",
+      "hardness": 0,
+      "tool": "any",
+      "min_tier": 0,
+      "layer": "cutout",
+      "solid": false,
+      "opacity": 0,
+      "light": 0,
+      "biome_tint": true,
+      "textures": {
+        "all": [
+          12,
+          3
+        ]
+      },
+      "drops": [
+        {
+          "item": "vine",
+          "count": [
+            1,
+            1
+          ],
+          "chance": 1
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "key": "podzol",
+      "name": "Подзол",
+      "hardness": 0.5,
+      "tool": "shovel",
+      "min_tier": 0,
+      "layer": "opaque",
+      "solid": true,
+      "opacity": 15,
+      "light": 0,
+      "biome_tint": false,
+      "textures": {
+        "all": [
+          13,
+          3
+        ]
+      },
+      "drops": [
+        {
+          "item": "podzol",
+          "count": [
+            1,
+            1
+          ],
+          "chance": 1
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": 1001,
+      "key": "stick",
+      "name": "Палка",
+      "stack": 64,
+      "fuel_ticks": 100,
+      "icon": [
+        0,
+        8
+      ]
+    },
+    {
+      "id": 1002,
+      "key": "coal",
+      "name": "Уголь",
+      "stack": 64,
+      "fuel_ticks": 1600,
+      "icon": [
+        1,
+        8
+      ]
+    },
+    {
+      "id": 1003,
+      "key": "raw_iron",
+      "name": "Рудное железо",
+      "stack": 64,
+      "icon": [
+        2,
+        8
+      ]
+    },
+    {
+      "id": 1004,
+      "key": "iron_ingot",
+      "name": "Железный слиток",
+      "stack": 64,
+      "icon": [
+        3,
+        8
+      ]
+    },
+    {
+      "id": 1005,
+      "key": "raw_gold",
+      "name": "Рудное золото",
+      "stack": 64,
+      "icon": [
+        4,
+        8
+      ]
+    },
+    {
+      "id": 1006,
+      "key": "gold_ingot",
+      "name": "Золотой слиток",
+      "stack": 64,
+      "icon": [
+        5,
+        8
+      ]
+    },
+    {
+      "id": 1007,
+      "key": "diamond",
+      "name": "Алмаз",
+      "stack": 64,
+      "icon": [
+        6,
+        8
+      ]
+    },
+    {
+      "id": 1008,
+      "key": "redstone_dust",
+      "name": "Редстоун",
+      "stack": 64,
+      "places_block": "redstone_wire",
+      "icon": [
+        7,
+        8
+      ]
+    },
+    {
+      "id": 1009,
+      "key": "flint",
+      "name": "Кремень",
+      "stack": 64,
+      "icon": [
+        8,
+        8
+      ]
+    },
+    {
+      "id": 1010,
+      "key": "clay_ball",
+      "name": "Глина (шарик)",
+      "stack": 64,
+      "icon": [
+        9,
+        8
+      ]
+    },
+    {
+      "id": 1011,
+      "key": "brick",
+      "name": "Кирпич",
+      "stack": 64,
+      "icon": [
+        10,
+        8
+      ]
+    },
+    {
+      "id": 1012,
+      "key": "glowstone_dust",
+      "name": "Светокаменная пыль",
+      "stack": 64,
+      "icon": [
+        11,
+        8
+      ]
+    },
+    {
+      "id": 1013,
+      "key": "snowball",
+      "name": "Снежок",
+      "stack": 16,
+      "icon": [
+        12,
+        8
+      ]
+    },
+    {
+      "id": 1014,
+      "key": "gunpowder",
+      "name": "Порох",
+      "stack": 64,
+      "icon": [
+        13,
+        8
+      ]
+    },
+    {
+      "id": 1015,
+      "key": "oak_sapling",
+      "name": "Саженец дуба",
+      "stack": 64,
+      "fuel_ticks": 100,
+      "icon": [
+        14,
+        8
+      ]
+    },
+    {
+      "id": 1016,
+      "key": "wheat_seeds",
+      "name": "Семена пшеницы",
+      "stack": 64,
+      "icon": [
+        15,
+        8
+      ]
+    },
+    {
+      "id": 1017,
+      "key": "wheat",
+      "name": "Пшеница",
+      "stack": 64,
+      "icon": [
+        0,
+        9
+      ]
+    },
+    {
+      "id": 1018,
+      "key": "apple",
+      "name": "Яблоко",
+      "stack": 64,
+      "food": {
+        "hunger": 4,
+        "saturation": 2.4
+      },
+      "icon": [
+        1,
+        9
+      ]
+    },
+    {
+      "id": 1019,
+      "key": "bread",
+      "name": "Хлеб",
+      "stack": 64,
+      "food": {
+        "hunger": 5,
+        "saturation": 6
+      },
+      "icon": [
+        2,
+        9
+      ]
+    },
+    {
+      "id": 1020,
+      "key": "raw_beef",
+      "name": "Сырая говядина",
+      "stack": 64,
+      "food": {
+        "hunger": 3,
+        "saturation": 1.8
+      },
+      "icon": [
+        3,
+        9
+      ]
+    },
+    {
+      "id": 1021,
+      "key": "cooked_beef",
+      "name": "Жареная говядина",
+      "stack": 64,
+      "food": {
+        "hunger": 8,
+        "saturation": 12.8
+      },
+      "icon": [
+        4,
+        9
+      ]
+    },
+    {
+      "id": 1022,
+      "key": "bucket",
+      "name": "Ведро",
+      "stack": 16,
+      "icon": [
+        5,
+        9
+      ]
+    },
+    {
+      "id": 1023,
+      "key": "water_bucket",
+      "name": "Ведро воды",
+      "stack": 1,
+      "icon": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": 1024,
+      "key": "lava_bucket",
+      "name": "Ведро лавы",
+      "stack": 1,
+      "fuel_ticks": 20000,
+      "icon": [
+        7,
+        9
+      ]
+    },
+    {
+      "id": 1101,
+      "key": "wooden_pickaxe",
+      "name": "Деревянная кирка",
+      "stack": 1,
+      "tool": {
+        "type": "pickaxe",
+        "tier": 1,
+        "speed": 2,
+        "durability": 59,
+        "damage": 2
+      },
+      "icon": [
+        0,
+        10
+      ]
+    },
+    {
+      "id": 1102,
+      "key": "wooden_axe",
+      "name": "Деревянный топор",
+      "stack": 1,
+      "tool": {
+        "type": "axe",
+        "tier": 1,
+        "speed": 2,
+        "durability": 59,
+        "damage": 3
+      },
+      "icon": [
+        1,
+        10
+      ]
+    },
+    {
+      "id": 1103,
+      "key": "wooden_shovel",
+      "name": "Деревянная лопата",
+      "stack": 1,
+      "tool": {
+        "type": "shovel",
+        "tier": 1,
+        "speed": 2,
+        "durability": 59,
+        "damage": 1
+      },
+      "icon": [
+        2,
+        10
+      ]
+    },
+    {
+      "id": 1104,
+      "key": "wooden_sword",
+      "name": "Деревянный меч",
+      "stack": 1,
+      "tool": {
+        "type": "sword",
+        "tier": 1,
+        "speed": 1.5,
+        "durability": 59,
+        "damage": 4
+      },
+      "icon": [
+        3,
+        10
+      ]
+    },
+    {
+      "id": 1105,
+      "key": "stone_pickaxe",
+      "name": "Каменная кирка",
+      "stack": 1,
+      "tool": {
+        "type": "pickaxe",
+        "tier": 2,
+        "speed": 4,
+        "durability": 131,
+        "damage": 3
+      },
+      "icon": [
+        4,
+        10
+      ]
+    },
+    {
+      "id": 1106,
+      "key": "stone_axe",
+      "name": "Каменный топор",
+      "stack": 1,
+      "tool": {
+        "type": "axe",
+        "tier": 2,
+        "speed": 4,
+        "durability": 131,
+        "damage": 4
+      },
+      "icon": [
+        5,
+        10
+      ]
+    },
+    {
+      "id": 1107,
+      "key": "stone_shovel",
+      "name": "Каменная лопата",
+      "stack": 1,
+      "tool": {
+        "type": "shovel",
+        "tier": 2,
+        "speed": 4,
+        "durability": 131,
+        "damage": 2
+      },
+      "icon": [
+        6,
+        10
+      ]
+    },
+    {
+      "id": 1108,
+      "key": "stone_sword",
+      "name": "Каменный меч",
+      "stack": 1,
+      "tool": {
+        "type": "sword",
+        "tier": 2,
+        "speed": 1.5,
+        "durability": 131,
+        "damage": 5
+      },
+      "icon": [
+        7,
+        10
+      ]
+    },
+    {
+      "id": 1109,
+      "key": "iron_pickaxe",
+      "name": "Железная кирка",
+      "stack": 1,
+      "tool": {
+        "type": "pickaxe",
+        "tier": 3,
+        "speed": 6,
+        "durability": 250,
+        "damage": 4
+      },
+      "icon": [
+        8,
+        10
+      ]
+    },
+    {
+      "id": 1110,
+      "key": "iron_axe",
+      "name": "Железный топор",
+      "stack": 1,
+      "tool": {
+        "type": "axe",
+        "tier": 3,
+        "speed": 6,
+        "durability": 250,
+        "damage": 5
+      },
+      "icon": [
+        9,
+        10
+      ]
+    },
+    {
+      "id": 1111,
+      "key": "iron_shovel",
+      "name": "Железная лопата",
+      "stack": 1,
+      "tool": {
+        "type": "shovel",
+        "tier": 3,
+        "speed": 6,
+        "durability": 250,
+        "damage": 3
+      },
+      "icon": [
+        10,
+        10
+      ]
+    },
+    {
+      "id": 1112,
+      "key": "iron_sword",
+      "name": "Железный меч",
+      "stack": 1,
+      "tool": {
+        "type": "sword",
+        "tier": 3,
+        "speed": 1.5,
+        "durability": 250,
+        "damage": 6
+      },
+      "icon": [
+        11,
+        10
+      ]
+    },
+    {
+      "id": 1113,
+      "key": "diamond_pickaxe",
+      "name": "Алмазная кирка",
+      "stack": 1,
+      "tool": {
+        "type": "pickaxe",
+        "tier": 4,
+        "speed": 8,
+        "durability": 1561,
+        "damage": 5
+      },
+      "icon": [
+        12,
+        10
+      ]
+    },
+    {
+      "id": 1114,
+      "key": "diamond_axe",
+      "name": "Алмазный топор",
+      "stack": 1,
+      "tool": {
+        "type": "axe",
+        "tier": 4,
+        "speed": 8,
+        "durability": 1561,
+        "damage": 6
+      },
+      "icon": [
+        13,
+        10
+      ]
+    },
+    {
+      "id": 1115,
+      "key": "diamond_shovel",
+      "name": "Алмазная лопата",
+      "stack": 1,
+      "tool": {
+        "type": "shovel",
+        "tier": 4,
+        "speed": 8,
+        "durability": 1561,
+        "damage": 4
+      },
+      "icon": [
+        14,
+        10
+      ]
+    },
+    {
+      "id": 1116,
+      "key": "diamond_sword",
+      "name": "Алмазный меч",
+      "stack": 1,
+      "tool": {
+        "type": "sword",
+        "tier": 4,
+        "speed": 1.5,
+        "durability": 1561,
+        "damage": 7
+      },
+      "icon": [
+        15,
+        10
+      ]
+    },
+    {
+      "id": 1201,
+      "key": "iron_helmet",
+      "name": "Железный шлем",
+      "stack": 1,
+      "armor": {
+        "slot": "head",
+        "defense": 2,
+        "durability": 165
+      },
+      "icon": [
+        0,
+        11
+      ]
+    },
+    {
+      "id": 1202,
+      "key": "iron_chestplate",
+      "name": "Железный нагрудник",
+      "stack": 1,
+      "armor": {
+        "slot": "chest",
+        "defense": 6,
+        "durability": 240
+      },
+      "icon": [
+        1,
+        11
+      ]
+    },
+    {
+      "id": 1203,
+      "key": "iron_leggings",
+      "name": "Железные поножи",
+      "stack": 1,
+      "armor": {
+        "slot": "legs",
+        "defense": 5,
+        "durability": 225
+      },
+      "icon": [
+        2,
+        11
+      ]
+    },
+    {
+      "id": 1204,
+      "key": "iron_boots",
+      "name": "Железные ботинки",
+      "stack": 1,
+      "armor": {
+        "slot": "feet",
+        "defense": 2,
+        "durability": 195
+      },
+      "icon": [
+        3,
+        11
+      ]
+    },
+    {
+      "id": 1205,
+      "key": "diamond_helmet",
+      "name": "Алмазный шлем",
+      "stack": 1,
+      "armor": {
+        "slot": "head",
+        "defense": 3,
+        "durability": 363
+      },
+      "icon": [
+        4,
+        11
+      ]
+    },
+    {
+      "id": 1206,
+      "key": "diamond_chestplate",
+      "name": "Алмазный нагрудник",
+      "stack": 1,
+      "armor": {
+        "slot": "chest",
+        "defense": 8,
+        "durability": 528
+      },
+      "icon": [
+        5,
+        11
+      ]
+    },
+    {
+      "id": 1207,
+      "key": "diamond_leggings",
+      "name": "Алмазные поножи",
+      "stack": 1,
+      "armor": {
+        "slot": "legs",
+        "defense": 6,
+        "durability": 495
+      },
+      "icon": [
+        6,
+        11
+      ]
+    },
+    {
+      "id": 1208,
+      "key": "diamond_boots",
+      "name": "Алмазные ботинки",
+      "stack": 1,
+      "armor": {
+        "slot": "feet",
+        "defense": 3,
+        "durability": 429
+      },
+      "icon": [
+        7,
+        11
+      ]
+    }
+  ],
+  "tags": {
+    "planks": [
+      "oak_planks",
+      "birch_planks",
+      "spruce_planks"
+    ]
+  },
+  "crafting_recipes": [
+    {
+      "type": "shapeless",
+      "ingredients": [
+        "oak_log"
+      ],
+      "result": {
+        "item": "oak_planks",
+        "count": 4
+      }
+    },
+    {
+      "type": "shapeless",
+      "ingredients": [
+        "birch_log"
+      ],
+      "result": {
+        "item": "birch_planks",
+        "count": 4
+      }
+    },
+    {
+      "type": "shapeless",
+      "ingredients": [
+        "spruce_log"
+      ],
+      "result": {
+        "item": "spruce_planks",
+        "count": 4
+      }
+    },
+    {
+      "type": "shaped",
+      "pattern": [
+        "#",
+        "#"
+      ],
+      "key": {
+        "#": "#planks"
+      },
+      "result": {
+        "item": "stick",
+        "count": 4
+      }
+    },
+    {
+      "type": "shaped",
+      "pattern": [
+        "##",
+        "##"
+      ],
+      "key": {
+        "#": "#planks"
+      },
+      "result": {
+        "item": "crafting_table",
+        "count": 1
+      }
+    },
+    {
+      "type": "shaped",
+      "pattern": [
+        "###",
+        "# #",
+        "###"
+      ],
+      "key": {
+        "#": "cobblestone"
+      },
+      "result": {
+        "item": "furnace",
+        "count": 1
+      }
+    },
+    {
+      "type": "shaped",
+      "pattern": [
+        "###",
+        "# #",
+        "###"
+      ],
+      "key": {
+        "#": "#planks"
+      },
+      "result": {
+        "item": "chest",
+        "count": 1
+      }
+    },
+    {
+      "type": "shaped",
+      "pattern": [
+        "C",
+        "S"
+      ],
+      "key": {
+        "C": "coal",
+        "S": "stick"
+      },
+      "result": {
+        "item": "torch",
+        "count": 4
+      }
+    },
+    {
+      "type": "shaped",
+      "pattern": [
+        "###"
+      ],
+      "key": {
+        "#": "oak_planks"
+      },
+      "result": {
+        "item": "oak_slab",
+        "count": 6
+      }
+    },
+    {
+      "type": "shaped",
+      "pattern": [
+        "##",
+        "##"
+      ],
+      "key": {
+        "#": "sand"
+      },
+      "result": {
+        "item": "sandstone",
+        "count": 1
+      }
+    },
+    {
+      "type": "shaped",
+      "pattern": [
+        "##",
+        "##"
+      ],
+      "key": {
+        "#": "brick"
+      },
+      "result": {
+        "item": "brick_block",
+        "count": 1
+      }
+    },
+    {
+      "type": "shaped",
+      "pattern": [
+        "##",
+        "##"
+      ],
+      "key": {
+        "#": "glowstone_dust"
+      },
+      "result": {
+        "item": "glowstone",
+        "count": 1
+      }
+    },
+    {
+      "type": "shaped",
+      "pattern": [
+        "###"
+      ],
+      "key": {
+        "#": "wheat"
+      },
+      "result": {
+        "item": "bread",
+        "count": 1
+      }
+    },
+    {
+      "type": "shaped",
+      "pattern": [
+        "I I",
+        " I "
+      ],
+      "key": {
+        "I": "iron_ingot"
+      },
+      "result": {
+        "item": "bucket",
+        "count": 1
+      }
+    },
+    {
+      "type": "shaped",
+      "pattern": [
+        "GSG",
+        "SGS",
+        "GSG"
+      ],
+      "key": {
+        "G": "gunpowder",
+        "S": "sand"
+      },
+      "result": {
+        "item": "tnt",
+        "count": 1
+      }
+    },
+    {
+      "type": "shaped",
+      "pattern": [
+        "S",
+        "#"
+      ],
+      "key": {
+        "S": "stick",
+        "#": "cobblestone"
+      },
+      "result": {
+        "item": "lever",
+        "count": 1
+      }
+    },
+    {
+      "type": "shaped",
+      "pattern": [
+        " R ",
+        "RGR",
+        " R "
+      ],
+      "key": {
+        "R": "redstone_dust",
+        "G": "glowstone"
+      },
+      "result": {
+        "item": "redstone_lamp",
+        "count": 1
+      }
+    },
+    {
+      "type": "shaped",
+      "pattern": [
+        "###",
+        " S ",
+        " S "
+      ],
+      "key": {
+        "#": "#planks",
+        "S": "stick"
+      },
+      "result": {
+        "item": "wooden_pickaxe",
+        "count": 1
+      }
+    },
+    {
+      "type": "shaped",
+      "pattern": [
+        "##",
+        "#S",
+        " S"
+      ],
+      "key": {
+        "#": "#planks",
+        "S": "stick"
+      },
+      "result": {
+        "item": "wooden_axe",
+        "count": 1
+      }
+    },
+    {
+      "type": "shaped",
+      "pattern": [
+        "#",
+        "S",
+        "S"
+      ],
+      "key": {
+        "#": "#planks",
+        "S": "stick"
+      },
+      "result": {
+        "item": "wooden_shovel",
+        "count": 1
+      }
+    },
+    {
+      "type": "shaped",
+      "pattern": [
+        "#",
+        "#",
+        "S"
+      ],
+      "key": {
+        "#": "#planks",
+        "S": "stick"
+      },
+      "result": {
+        "item": "wooden_sword",
+        "count": 1
+      }
+    },
+    {
+      "type": "shaped",
+      "pattern": [
+        "###",
+        " S ",
+        " S "
+      ],
+      "key": {
+        "#": "cobblestone",
+        "S": "stick"
+      },
+      "result": {
+        "item": "stone_pickaxe",
+        "count": 1
+      }
+    },
+    {
+      "type": "shaped",
+      "pattern": [
+        "##",
+        "#S",
+        " S"
+      ],
+      "key": {
+        "#": "cobblestone",
+        "S": "stick"
+      },
+      "result": {
+        "item": "stone_axe",
+        "count": 1
+      }
+    },
+    {
+      "type": "shaped",
+      "pattern": [
+        "#",
+        "S",
+        "S"
+      ],
+      "key": {
+        "#": "cobblestone",
+        "S": "stick"
+      },
+      "result": {
+        "item": "stone_shovel",
+        "count": 1
+      }
+    },
+    {
+      "type": "shaped",
+      "pattern": [
+        "#",
+        "#",
+        "S"
+      ],
+      "key": {
+        "#": "cobblestone",
+        "S": "stick"
+      },
+      "result": {
+        "item": "stone_sword",
+        "count": 1
+      }
+    },
+    {
+      "type": "shaped",
+      "pattern": [
+        "###",
+        " S ",
+        " S "
+      ],
+      "key": {
+        "#": "iron_ingot",
+        "S": "stick"
+      },
+      "result": {
+        "item": "iron_pickaxe",
+        "count": 1
+      }
+    },
+    {
+      "type": "shaped",
+      "pattern": [
+        "##",
+        "#S",
+        " S"
+      ],
+      "key": {
+        "#": "iron_ingot",
+        "S": "stick"
+      },
+      "result": {
+        "item": "iron_axe",
+        "count": 1
+      }
+    },
+    {
+      "type": "shaped",
+      "pattern": [
+        "#",
+        "S",
+        "S"
+      ],
+      "key": {
+        "#": "iron_ingot",
+        "S": "stick"
+      },
+      "result": {
+        "item": "iron_shovel",
+        "count": 1
+      }
+    },
+    {
+      "type": "shaped",
+      "pattern": [
+        "#",
+        "#",
+        "S"
+      ],
+      "key": {
+        "#": "iron_ingot",
+        "S": "stick"
+      },
+      "result": {
+        "item": "iron_sword",
+        "count": 1
+      }
+    },
+    {
+      "type": "shaped",
+      "pattern": [
+        "###",
+        " S ",
+        " S "
+      ],
+      "key": {
+        "#": "diamond",
+        "S": "stick"
+      },
+      "result": {
+        "item": "diamond_pickaxe",
+        "count": 1
+      }
+    },
+    {
+      "type": "shaped",
+      "pattern": [
+        "##",
+        "#S",
+        " S"
+      ],
+      "key": {
+        "#": "diamond",
+        "S": "stick"
+      },
+      "result": {
+        "item": "diamond_axe",
+        "count": 1
+      }
+    },
+    {
+      "type": "shaped",
+      "pattern": [
+        "#",
+        "S",
+        "S"
+      ],
+      "key": {
+        "#": "diamond",
+        "S": "stick"
+      },
+      "result": {
+        "item": "diamond_shovel",
+        "count": 1
+      }
+    },
+    {
+      "type": "shaped",
+      "pattern": [
+        "#",
+        "#",
+        "S"
+      ],
+      "key": {
+        "#": "diamond",
+        "S": "stick"
+      },
+      "result": {
+        "item": "diamond_sword",
+        "count": 1
+      }
+    },
+    {
+      "type": "shaped",
+      "pattern": [
+        "###",
+        "# #"
+      ],
+      "key": {
+        "#": "iron_ingot"
+      },
+      "result": {
+        "item": "iron_helmet",
+        "count": 1
+      }
+    },
+    {
+      "type": "shaped",
+      "pattern": [
+        "# #",
+        "###",
+        "###"
+      ],
+      "key": {
+        "#": "iron_ingot"
+      },
+      "result": {
+        "item": "iron_chestplate",
+        "count": 1
+      }
+    },
+    {
+      "type": "shaped",
+      "pattern": [
+        "###",
+        "# #",
+        "# #"
+      ],
+      "key": {
+        "#": "iron_ingot"
+      },
+      "result": {
+        "item": "iron_leggings",
+        "count": 1
+      }
+    },
+    {
+      "type": "shaped",
+      "pattern": [
+        "# #",
+        "# #"
+      ],
+      "key": {
+        "#": "iron_ingot"
+      },
+      "result": {
+        "item": "iron_boots",
+        "count": 1
+      }
+    },
+    {
+      "type": "shaped",
+      "pattern": [
+        "###",
+        "# #"
+      ],
+      "key": {
+        "#": "diamond"
+      },
+      "result": {
+        "item": "diamond_helmet",
+        "count": 1
+      }
+    },
+    {
+      "type": "shaped",
+      "pattern": [
+        "# #",
+        "###",
+        "###"
+      ],
+      "key": {
+        "#": "diamond"
+      },
+      "result": {
+        "item": "diamond_chestplate",
+        "count": 1
+      }
+    },
+    {
+      "type": "shaped",
+      "pattern": [
+        "###",
+        "# #",
+        "# #"
+      ],
+      "key": {
+        "#": "diamond"
+      },
+      "result": {
+        "item": "diamond_leggings",
+        "count": 1
+      }
+    },
+    {
+      "type": "shaped",
+      "pattern": [
+        "# #",
+        "# #"
+      ],
+      "key": {
+        "#": "diamond"
+      },
+      "result": {
+        "item": "diamond_boots",
+        "count": 1
+      }
+    },
+    {
+      "type": "shaped",
+      "pattern": [
+        "#"
+      ],
+      "key": {
+        "#": "stone"
+      },
+      "result": {
+        "item": "button",
+        "count": 1
+      }
+    },
+    {
+      "type": "shaped",
+      "pattern": [
+        "##"
+      ],
+      "key": {
+        "#": "stone"
+      },
+      "result": {
+        "item": "pressure_plate",
+        "count": 1
+      }
+    }
+  ],
+  "smelting_recipes": [
+    {
+      "input": "raw_iron",
+      "output": "iron_ingot",
+      "cook_ticks": 200,
+      "xp": 0.7
+    },
+    {
+      "input": "raw_gold",
+      "output": "gold_ingot",
+      "cook_ticks": 200,
+      "xp": 1
+    },
+    {
+      "input": "sand",
+      "output": "glass",
+      "cook_ticks": 200,
+      "xp": 0.1
+    },
+    {
+      "input": "cobblestone",
+      "output": "stone",
+      "cook_ticks": 200,
+      "xp": 0.1
+    },
+    {
+      "input": "clay_ball",
+      "output": "brick",
+      "cook_ticks": 200,
+      "xp": 0.3
+    },
+    {
+      "input": "raw_beef",
+      "output": "cooked_beef",
+      "cook_ticks": 200,
+      "xp": 0.35
+    }
+  ]
+}

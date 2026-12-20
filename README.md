@@ -10,7 +10,7 @@
 [![PlayCanvas](https://shields.io/badge/PlayCanvas-165_FPS-FF6600?style=for-the-badge&logo=webgl&logoColor=white)](https://playcanvas.com)
 [![Ko-fi](https://shields.io/badge/Support-Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/cakemanhd)
 
-[Download Release](https://github.com) • [YouTube Showcase](YOUR_YOUTUBE_LINK) • [Support on Ko-fi](https://ko-fi.com)
+[Download Release](https://github.com/CakemanGit/buildshaft/releases) • [YouTube Showcase](YOUR_YOUTUBE_LINK) • [Support on Ko-fi](https://ko-fi.com/cakemanhd)
 
 </div>
 
